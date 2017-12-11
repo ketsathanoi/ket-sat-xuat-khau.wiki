@@ -1,0 +1,33 @@
+# Két Sắt chống cháy xuất khẩu 1400 điện tử hai khóa
+
+Tên sản phẩm	
+Két Sắt chống cháy 1400 điện tử hai khóa
+
+Model	[1400 DT 2K](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-1400-dien-tu-hai-khoa)
+
+Trọng lượng	400kg ± 5kg
+
+Kích thước ngoài	1430 * 770 * 770
+
+Tính năng	An Toàn chống cháy
+
+Khả năng chống cháy	
+Hệ thống khóa liên hoàn thông minh	
+
+Mầu sắc	Đen
+
+Thương hiệu	[WELKO](https://ketsathanoi.com)
+
+Bảo hành	36 Tháng
+
+Giá	Liên hệ 0982770404
+
+## Hình ảnh sản phẩm thực tế của két sắt 
+
+![Két Sắt chống cháy 1400 điện tử hai khóa](https://ketsathanoi.com/public/source/ket-sat-xuat-khau/1400-dt-2k/ket-sat-ngan-hang-k-370-doi-ma-nha1-xanh-16.jpg)
+
+![Két Sắt chống cháy 1400 điện tử hai khóa](https://ketsathanoi.com/public/source/ket-sat-xuat-khau/1400-dt-2k/ket-sat-ngan-hang-k-370-doi-ma-nha1-xanh-46.jpg)
+
+![Két Sắt chống cháy 1400 điện tử hai khóa](https://ketsathanoi.com/public/source/ket-sat-xuat-khau/1400-dt-2k/1700%202k%2025.jpg)
+
+Xem toàn bộ sản phẩm két sắt xuất khẩu tại: [https://ketsathanoi.com/san-pham/ket-sat-xuat-khau-cao-cap](https://ketsathanoi.com/san-pham/ket-sat-xuat-khau-cao-cap)  Xem thêm các sản phẩm khác tại: [https://ketsathanoi.com](https://ketsathanoi.com) > Chi tiết vui lòng liên hệ 098 2770404 

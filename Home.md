@@ -1,6 +1,10 @@
-# Két sắt ngân hàng BEMC
-Két sắt ngân hàng BEMC được sản xuất theo tiêu chuẩn Két sắt chuyện dụng ngân hàng Quốc tế - giá Việt Nam hiện đại nhất, thuộc sản phẩm két sắt có độ an toàn tuyệt đối cao.
-Két sắt ngân hàng BEMC là dòng két cao cấp được dùng chuyên dụng dành cho ngân hàng, két sắt ngân hàng có khả năng chống cháy cao, có độ bền cao, hơn nữa kích thước da dạng. Sản phẩm két sắt ngân hàng BEMC của đơn vị an toàn kho quỹ việt nam được nhiều đơn vị ưa chuộng sử dụng cho văn phòng, ngân hàng và các doanh nghiệp... được bảo hành 36 tháng.
+# Két sắt xuất khẩu cao cấp
 
->> Xem toàn bộ sản phẩm két sắt khách sạn tại: [https://ketsathanoi.com/san-pham/ket-sat-ngan-hang-bemc](https://ketsathanoi.com/san-pham/ket-sat-ngan-hang-bemc)  
->> Xem thêm các sản phẩm khác tại: [https://ketsathanoi.com](https://ketsathanoi.com) > Chi tiết vui lòng liên hệ 098 2770404 
+Két sắt xuất khẩu cao cấp là dòng két sắt được sản xuất tại việt nam bởi công ty cổ phần thiết bị vật tư ngân hàng và an toàn kho quỹ viêt nam. Đạt tiêu chuẩn chất lượng châu âu, có cấu tạo bởi thép dày, vững chắc chống nạy phá cửa hoặc thân két, chống va đập tốt.
+
+Mặt khoá két có tấm Inox chống khoan cắt hệ thống khoá. Có nhiều vị trí để sắp xếp các khay di động nhằm chia két thành các tầng nhỏ, phù hợp với các kích cỡ của những vật dụng cần lưu trữ bên trong két sắt.
+
+Ngoài ra két sắt xuất sử dụng các loại khóa vân tay, khóa điện tử còn được sử dụng công nghệ sơn vân bông, đây là một trong những công nghệ sơn hiện đại. Với màu sắc lịch lãm theo hệ màu tiêu chuẩn của Châu Âu.
+
+> Xem toàn bộ sản phẩm két sắt khách sạn tại: [https://ketsathanoi.com/san-pham/ket-sat-ngan-hang-bemc](https://ketsathanoi.com/san-pham/ket-sat-ngan-hang-bemc)  
+> Xem thêm các sản phẩm khác tại: [https://ketsathanoi.com](https://ketsathanoi.com) > Chi tiết vui lòng liên hệ 098 2770404 

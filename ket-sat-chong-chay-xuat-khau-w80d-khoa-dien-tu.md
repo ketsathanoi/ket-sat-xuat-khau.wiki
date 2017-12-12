@@ -33,6 +33,12 @@ Giá	Liên hệ 0982770404
 
 ## Két sắt gia đình chống cháy khóa điện tử W80DA
 
+Các sản phẩm cùng loại khác
+* [Két Sắt Xuất Khẩu KS80 EK](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80-ek/)
+* [Két Sắt Xuất Khẩu KS80](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80/)
+* [Két Sắt Xuất Khẩu KS80 E black](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80-e-black/)
+* [Két Bạc chống cháy W80D a điện tử](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-chong-chay-xuat-khau-w80d-khoa-dien-tu/)
+
 Mang trên mình một bộ khóa két sắt tự động. Sản phẩm két sắt gia đình chống cháy W80D được trang bị 06 chốt an toàn siêu cứng và hệ thống bản lề treo bên ngoài tiếp kiệm không gian.
 
 Thương hiệu két sắt két bạc chống cháy welko safe đã được đăng ký nhãn hiệu vùng với hình thức bên ngoài đẹp hiện đại.

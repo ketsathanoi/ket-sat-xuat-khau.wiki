@@ -23,6 +23,12 @@ Với sự xuất hiện của sản phẩm két sắt xuất khẩu ks125E mầ
 
 Két sắt ks125 nâu được trang bị hệ thống an ninh với 01 khóa điện tử, 01 khóa bát giác và đặc biệt có thêm sự xuất hiện của tay cầm mở két.
 
+Các sản phẩm cùng loại khác
+* [két sắt điện tử xuất khẩu KS125 khóa điện tử màu nâu](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-dien-tu-xuat-khau-ks125-khoa-dien-tu-mau-nau/)
+* [Két Bạc chống cháy xuất khẩu W125 khóa điện tử](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-bac-chong-chay-xuat-khau-w125-khoa-dien-tu/)
+* [Két sắt an toàn xuất khẩu KS140 khóa điện tử mầu nâu](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-an-toan-xuat-khau-ks140-khoa-dien-tu-mau-nau/)
+* [Két sắt an toàn xuất khẩu KS140 khóa điện tử màu đồng](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-an-toan-xuat-khau-ks140-khoa-dien-tu-mau-dong/)
+
 két sắt ks125 có trọng lượng vào khoảng 125kg với bản lề treo bên ngoài
 
 bên trong lòng két được chia thành 02 khoang chứa đồ bằng hệ thống ngăn kéo rõ ràng riêng biệt.

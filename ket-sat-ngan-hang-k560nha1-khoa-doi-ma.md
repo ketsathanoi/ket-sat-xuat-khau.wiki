@@ -22,6 +22,12 @@ Bảo hành	36 Tháng
 Giá	
 21,500,000 vnđ
 
+Xem các sản phẩm cùng loại khác
+* [Két sắt ngân hàng K250 khóa đổi mã](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-k250-khoa-doi-ma/)
+* [Két Sắt Ngân Hàng K370NHA1 khóa Đổi Mã](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-k370nha1-khoa-doi-ma/)
+* [Két sắt ngân hàng K560NHA1 khóa đổi mã](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-k560nha1-khoa-doi-ma/)
+* [Két sắt ngân hàng K600 NHA1 khóa đổi mã](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-k600-nha1-khoa-doi-ma/)
+
 ## Hình ảnh sản phẩm thực tế của két sắt 
 
 ![Két sắt ngân hàng bemc](https://ketsathanoi.com/public/source/ket-sat-ngan-hang/K560-NHA1/ket-sat-ngan-hang-k-560-doi-ma-nha1-xanh-1.jpg)

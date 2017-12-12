@@ -26,6 +26,12 @@ Bảo hành	36 Tháng
 
 Giá Liên hệ 0982770404
 
+Các sản phẩm cùng loại khác
+* [Két Sắt Xuất Khẩu KS80 EK](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80-ek/)
+* [Két Sắt Xuất Khẩu KS80](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80/)
+* [Két Sắt Xuất Khẩu KS80 E black](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80-e-black/)
+* [Két Bạc chống cháy W80D a điện tử](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-chong-chay-xuat-khau-w80d-khoa-dien-tu/)
+
 ## Hình ảnh sản phẩm thực tế của két sắt 
 ![](https://ketsathanoi.com/public/source/ket-sat-xuat-khau/ks80/ks80-ek/w60%204.jpg)
 ![](https://ketsathanoi.com/public/source/ket-sat-xuat-khau/ks80/ks80-ek/w60%206.jpg)

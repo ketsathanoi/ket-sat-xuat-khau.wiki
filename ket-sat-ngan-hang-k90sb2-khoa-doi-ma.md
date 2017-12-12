@@ -31,6 +31,11 @@ Giá
 
 ![Két sắt ngân hàng K90SB2 khóa đổi mã](https://ketsathanoi.com/public/source/ket-sat-ngan-hang/K90SB2/ket-sat-ngan-hang-k-90-doi-ma-sb2-xanh-3.jpg)
 
+Các sản phẩm cùng loại
+* [Két sắt ngân hàng GD100](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-gd100)
+* [Két sắt ngân hàng K50SB2 khóa đổi mã](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-k50sb2-khoa-doi-ma/)
+* [Két sắt ngân hàng K70SB2 khóa đổi mã](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-k70sb2-khoa-doi-ma/)
+* [Két sắt ngân hàng K90SB2 khóa đổi mã](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-ngan-hang-k90sb2-khoa-doi-ma/)
 ## Két ngân hàng K90SB2 khóa đổi mã
 
 Két sắt két bạc ngân hàng K90SB2 khóa đổi mã là một sản phẩm an toàn sử dụng cho các doanh nghiệp, các ngân hàng lớn của Việt Nam.

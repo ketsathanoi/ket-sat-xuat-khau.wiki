@@ -17,7 +17,11 @@ Thương hiệu [két sắt cao cấp welko](https://ketsathanoi.com)
 Bảo hành 36 tháng	
 
 Giá Liên hệ 0982770404
-
+Các sản phẩm cùng loại khác
+* [Két Sắt Xuất Khẩu KS80D EK](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80d-ek/)
+* [Két sắt xuất khẩu Ks80D khóa điện tử](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80d-khoa-dien-tu/)
+* [két sắt điện tử xuất khẩu KS125 E mầu Đồng](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-dien-tu-xuat-khau-ks125-e-mau-dong/)
+* [két sắt điện tử xuất khẩu KS 125 E Đen](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-dien-tu-xuat-khau-ks125-e-mau-den/)
 ## Hình ảnh sản phẩm thực tế của két sắt 
 
 ![két sắt điện tử xuất khẩu KS125 E mầu Đồng](https://ketsathanoi.com/public/source/ket-sat-xuat-khau/ks125-e/ks125-e-dong/ket-sat-canh-duc-ks125-dong-doi-ma-12.jpg)

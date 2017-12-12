@@ -34,6 +34,12 @@ Dòng sản phẩm két sắt KS80 EK được sản xuất bằng công nghệ 
 
 Két sắt KS80D là loại két có dáng đứng với 04 chân được làm bằng cao su mềm. Điều này tạo nên sự êm ái khi đặt két trên nền sàn.
 
+Các sản phẩm cùng loại khác
+* [Két Sắt Xuất Khẩu KS80D EK](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80d-ek/)
+* [Két sắt xuất khẩu Ks80D khóa điện tử](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-xuat-khau-ks80d-khoa-dien-tu/)
+* [két sắt điện tử xuất khẩu KS125 E mầu Đồng](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-dien-tu-xuat-khau-ks125-e-mau-dong/)
+* [két sắt điện tử xuất khẩu KS 125 E Đen](https://github.com/ketsathanoi/ket-sat-xuat-khau/wiki/ket-sat-dien-tu-xuat-khau-ks125-e-mau-den/)
+
 Với sản phẩm két sắt xuất khẩu cao cấp dòng KD80D EK thì bạn hoàn toàn yên tâm về an toàn của tài sản.
 
 Được trang bị hệ thống khóa két điện tử thông minh và hiện đại.

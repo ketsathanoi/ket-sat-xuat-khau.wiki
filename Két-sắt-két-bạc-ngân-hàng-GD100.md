@@ -22,8 +22,7 @@ Thương hiệu	Két sắt ngân hàng cao cấp
 
 Bảo hành	36 Tháng
 
-Giá	7,000,000 vnđ
+Giá	7,000,000 vnđ / [Xem chi tiết](https://ketsathanoi.com/chi-tiet/ket-sat-ket-bac-ngan-hang-gd100)
 
 ![](https://ketsathanoi.com/public/source/ket-sat-ngan-hang/GD100/ket-sat-ngan-hang-gd-100-1.jpg)
 
-[Xem chi tiết](https://ketsathanoi.com/chi-tiet/ket-sat-ket-bac-ngan-hang-gd100)
